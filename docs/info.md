@@ -9,12 +9,16 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The circuit detects when a door remains open and starts counting the elapsed time. If the door stays open after the selected time interval, an intermittent alarm is activated and remains active until the door is closed.
 
 ## How to test
 
-Explain how to use your project
+The desired delay is selected using a 4-position DIP switch (10, 30, 60, or 120 seconds). Once configured, the system operates automatically upon detecting that the door has been opened
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- Door-opening sensor (magnetic reed switch or equivalent).
+- 4-position DIP switch for time configuration.
+- Buzzer for audible alerts.
+- Power supply.
+- External 1 Hz clock signal generator.
